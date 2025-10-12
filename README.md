@@ -275,7 +275,7 @@ The production-ready extension will be in the `dist` folder.
 
 - ✅ **Local-first**: Chat history and configuration are stored locally in your browser
 - ✅ **AI Keys**: Stored securely in `chrome.storage.sync` (encrypted at rest by Chrome)
-- ✅ **Secure GitHub OAuth**: Sign-in and star verification run via our Cloudflare Worker backend (`algorithmace.0xarc.workers.dev`). Your GitHub access token remains on the server; the extension only stores a short‑lived JWT. Tokens can be revoked server‑side.
+- ✅ **Secure GitHub OAuth**: Sign-in and star verification run via our Cloudflare Worker backend (`git-auth.0xarchit.is-a.dev`). Your GitHub access token remains on the server; the extension only stores a short‑lived JWT. Tokens can be revoked server‑side.
 - ✅ **Minimal Permissions**: Only the Chrome APIs necessary for core features
 - ✅ **No Analytics by Default**: Completely opt‑in if added later
 - ✅ **Open Source**: Full transparency of code and Worker implementation
