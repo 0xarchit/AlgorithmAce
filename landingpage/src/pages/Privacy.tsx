@@ -160,7 +160,7 @@ const Privacy = () => {
             </p>
             <ul className="list-disc list-inside space-y-2 text-muted-foreground mt-4">
               <li>GitHub: Open an issue on our repository</li>
-              <li>Email: privacy@algorithmace.dev</li>
+              <li>Email: mail@0xarchit.is-a.dev</li>
             </ul>
           </section>
 
